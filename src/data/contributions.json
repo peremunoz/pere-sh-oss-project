@@ -1,5 +1,24 @@
 [
   {
+    "id": "microsoft-kiota-8609",
+    "repo": "microsoft/kiota",
+    "repoUrl": "https://github.com/microsoft/kiota",
+    "prNumber": 8609,
+    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
+    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
+    "status": "open",
+    "createdAt": "2026-11-16",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-11-28",
+    "language": "C#",
+    "stats": {
+      "additions": 678,
+      "deletions": 26,
+      "filesChanged": 5
+    }
+  },
+  {
     "id": "vuejs-eslint-plugin-vue-3214",
     "repo": "vuejs/eslint-plugin-vue",
     "repoUrl": "https://github.com/vuejs/eslint-plugin-vue",
@@ -16,25 +35,6 @@
       "additions": 470,
       "deletions": 47,
       "filesChanged": 6
-    }
-  },
-  {
-    "id": "microsoft-kiota-8609",
-    "repo": "microsoft/kiota",
-    "repoUrl": "https://github.com/microsoft/kiota",
-    "prNumber": 8609,
-    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
-    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
-    "status": "open",
-    "createdAt": "2026-11-16",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-11-26",
-    "language": "C#",
-    "stats": {
-      "additions": 679,
-      "deletions": 26,
-      "filesChanged": 5
     }
   },
   {
