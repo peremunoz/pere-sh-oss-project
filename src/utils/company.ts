@@ -5,6 +5,7 @@ export interface CompanyInfo {
 }
 
 const COMPANY_ACCOUNTS: CompanyInfo[] = [
+  { id: 'adobe', name: 'Adobe', account: 'adobe' },
   { id: 'microsoft', name: 'Microsoft', account: 'microsoft' },
   { id: 'vuejs', name: 'Vue.js', account: 'vuejs' },
   { id: 'obsidian', name: 'Obsidian', account: 'obsidianmd' },
