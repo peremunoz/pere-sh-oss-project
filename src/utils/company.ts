@@ -2,13 +2,17 @@ export interface CompanyInfo {
   id: string;
   name: string;
   account: string;
+  category: 'company' | 'project';
 }
 
 const COMPANY_ACCOUNTS: CompanyInfo[] = [
-  { id: 'adobe', name: 'Adobe', account: 'adobe' },
-  { id: 'microsoft', name: 'Microsoft', account: 'microsoft' },
-  { id: 'vuejs', name: 'Vue.js', account: 'vuejs' },
-  { id: 'obsidian', name: 'Obsidian', account: 'obsidianmd' },
+  // Companies
+  { id: 'adobe', name: 'Adobe', account: 'adobe', category: 'company' },
+  { id: 'microsoft', name: 'Microsoft', account: 'microsoft', category: 'company' },
+  // Projects
+  { id: 'obsidian', name: 'Obsidian', account: 'obsidianmd', category: 'project' },
+  { id: 'serilog', name: 'Serilog', account: 'serilog', category: 'project' },
+  { id: 'vuejs', name: 'Vue.js', account: 'vuejs', category: 'project' },
 ];
 
 /** Returns company metadata when a repository belongs to a mapped GitHub account. */
