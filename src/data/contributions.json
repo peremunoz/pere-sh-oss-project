@@ -1,5 +1,100 @@
 [
   {
+    "id": "rjsf-team-react-jsonschema-form-6041",
+    "repo": "rjsf-team/react-jsonschema-form",
+    "repoUrl": "https://github.com/rjsf-team/react-jsonschema-form",
+    "prNumber": 6041,
+    "prTitle": "test(docs): cover the upgrade guide plugin rules for dotfiles, empty links, __ titles and entry links",
+    "prUrl": "https://github.com/rjsf-team/react-jsonschema-form/pull/6041",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-02",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 33,
+      "deletions": 3,
+      "filesChanged": 1
+    }
+  },
+  {
+    "id": "adobe-react-spectrum-11067",
+    "repo": "adobe/react-spectrum",
+    "repoUrl": "https://github.com/adobe/react-spectrum",
+    "prNumber": 11067,
+    "prTitle": "fix(ToggleButtonGroup): focus selected item on keyboard entry in single-selection mode",
+    "prUrl": "https://github.com/adobe/react-spectrum/pull/11067",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-02",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 342,
+      "deletions": 6,
+      "filesChanged": 4
+    }
+  },
+  {
+    "id": "serilog-serilog-2270",
+    "repo": "serilog/serilog",
+    "repoUrl": "https://github.com/serilog/serilog",
+    "prNumber": 2270,
+    "prTitle": "Fix BatchingSink dropping an event when shutdown is signalled during DrainOnFailure (#2268)",
+    "prUrl": "https://github.com/serilog/serilog/pull/2270",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-01",
+    "language": "C#",
+    "stats": {
+      "additions": 120,
+      "deletions": 3,
+      "filesChanged": 2
+    }
+  },
+  {
+    "id": "h3js-h3-1690",
+    "repo": "h3js/h3",
+    "repoUrl": "https://github.com/h3js/h3",
+    "prNumber": 1690,
+    "prTitle": "fix(middleware): catch 404 and returned errors in onError middleware",
+    "prUrl": "https://github.com/h3js/h3/pull/1690",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-01",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 156,
+      "deletions": 7,
+      "filesChanged": 2
+    }
+  },
+  {
+    "id": "compiler-explorer-compiler-explorer-9833",
+    "repo": "compiler-explorer/compiler-explorer",
+    "repoUrl": "https://github.com/compiler-explorer/compiler-explorer",
+    "prNumber": 9833,
+    "prTitle": "Read MapFileReader maps asynchronously via readOutputFile",
+    "prUrl": "https://github.com/compiler-explorer/compiler-explorer/pull/9833",
+    "status": "merged",
+    "createdAt": "2026-12-01",
+    "mergedAt": "2026-12-01",
+    "closedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 106,
+      "deletions": 35,
+      "filesChanged": 8
+    }
+  },
+  {
     "id": "microsoft-kiota-8609",
     "repo": "microsoft/kiota",
     "repoUrl": "https://github.com/microsoft/kiota",
