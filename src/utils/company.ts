@@ -13,6 +13,7 @@ const COMPANY_ACCOUNTS: AccountEntry[] = [
 ];
 
 const PROJECT_ACCOUNTS: AccountEntry[] = [
+  { id: 'akkadotnet', name: 'Akka.NET', account: 'akkadotnet' },
   { id: 'obsidian', name: 'Obsidian', account: 'obsidianmd' },
   { id: 'serilog', name: 'Serilog', account: 'serilog' },
   { id: 'vuejs', name: 'Vue.js', account: 'vuejs' },
