@@ -6,7 +6,7 @@
     "prNumber": 3335,
     "prTitle": "Fix empty CVariant crashing JSON export and CR2W serialization",
     "prUrl": "https://github.com/WolvenKit/WolvenKit/pull/3335",
-    "status": "draft",
+    "status": "open",
     "createdAt": "2026-12-05",
     "mergedAt": null,
     "closedAt": null,
@@ -29,12 +29,31 @@
     "createdAt": "2026-12-01",
     "mergedAt": null,
     "closedAt": null,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-05",
     "language": "TypeScript",
     "stats": {
-      "additions": 53,
-      "deletions": 10,
-      "filesChanged": 2
+      "additions": 65,
+      "deletions": 12,
+      "filesChanged": 3
+    }
+  },
+  {
+    "id": "akkadotnet-akka-net-9165",
+    "repo": "akkadotnet/akka.net",
+    "repoUrl": "https://github.com/akkadotnet/akka.net",
+    "prNumber": 9165,
+    "prTitle": "Inherit base-class message formatter defaults and match Option<T> field formatters",
+    "prUrl": "https://github.com/akkadotnet/akka.net/pull/9165",
+    "status": "open",
+    "createdAt": "2026-12-05",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-05",
+    "language": "C#",
+    "stats": {
+      "additions": 539,
+      "deletions": 29,
+      "filesChanged": 6
     }
   },
   {
