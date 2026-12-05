@@ -1,5 +1,24 @@
 [
   {
+    "id": "wolvenkit-wolvenkit-3335",
+    "repo": "WolvenKit/WolvenKit",
+    "repoUrl": "https://github.com/WolvenKit/WolvenKit",
+    "prNumber": 3335,
+    "prTitle": "Fix empty CVariant crashing JSON export and CR2W serialization",
+    "prUrl": "https://github.com/WolvenKit/WolvenKit/pull/3335",
+    "status": "draft",
+    "createdAt": "2026-12-05",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-05",
+    "language": "C#",
+    "stats": {
+      "additions": 298,
+      "deletions": 14,
+      "filesChanged": 8
+    }
+  },
+  {
     "id": "rjsf-team-react-jsonschema-form-6041",
     "repo": "rjsf-team/react-jsonschema-form",
     "repoUrl": "https://github.com/rjsf-team/react-jsonschema-form",
@@ -10,12 +29,12 @@
     "createdAt": "2026-12-01",
     "mergedAt": null,
     "closedAt": null,
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "language": "TypeScript",
     "stats": {
-      "additions": 33,
-      "deletions": 3,
-      "filesChanged": 1
+      "additions": 53,
+      "deletions": 10,
+      "filesChanged": 2
     }
   },
   {
@@ -29,12 +48,31 @@
     "createdAt": "2026-12-01",
     "mergedAt": null,
     "closedAt": null,
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-04",
     "language": "TypeScript",
     "stats": {
-      "additions": 342,
-      "deletions": 6,
-      "filesChanged": 4
+      "additions": 340,
+      "deletions": 2,
+      "filesChanged": 3
+    }
+  },
+  {
+    "id": "copperheadhq-copperhead-570",
+    "repo": "copperheadhq/copperhead",
+    "repoUrl": "https://github.com/copperheadhq/copperhead",
+    "prNumber": 570,
+    "prTitle": "fix(draft): avoid infinite loop when a group overflows A0",
+    "prUrl": "https://github.com/copperheadhq/copperhead/pull/570",
+    "status": "open",
+    "createdAt": "2026-12-04",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-04",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 134,
+      "deletions": 9,
+      "filesChanged": 2
     }
   },
   {
