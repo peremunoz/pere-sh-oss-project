@@ -25,15 +25,15 @@
     "prNumber": 6041,
     "prTitle": "test(docs): cover the upgrade guide plugin rules for dotfiles, empty links, __ titles and entry links",
     "prUrl": "https://github.com/rjsf-team/react-jsonschema-form/pull/6041",
-    "status": "open",
+    "status": "merged",
     "createdAt": "2026-12-01",
-    "mergedAt": null,
-    "closedAt": null,
+    "mergedAt": "2026-12-05",
+    "closedAt": "2026-12-05",
     "updatedAt": "2026-12-05",
     "language": "TypeScript",
     "stats": {
-      "additions": 65,
-      "deletions": 12,
+      "additions": 73,
+      "deletions": 14,
       "filesChanged": 3
     }
   },
@@ -54,6 +54,44 @@
       "additions": 539,
       "deletions": 29,
       "filesChanged": 6
+    }
+  },
+  {
+    "id": "mattermost-mattermost-39563",
+    "repo": "mattermost/mattermost",
+    "repoUrl": "https://github.com/mattermost/mattermost",
+    "prNumber": 39563,
+    "prTitle": "Fix translations showing the opposite action in several locales",
+    "prUrl": "https://github.com/mattermost/mattermost/pull/39563",
+    "status": "open",
+    "createdAt": "2026-10-29",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-05",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 13,
+      "deletions": 13,
+      "filesChanged": 11
+    }
+  },
+  {
+    "id": "traceroot-ai-traceroot-3607",
+    "repo": "traceroot-ai/traceroot",
+    "repoUrl": "https://github.com/traceroot-ai/traceroot",
+    "prNumber": 3607,
+    "prTitle": "fix(dashboards): reject impossible calendar dates in resolveSiteWindow",
+    "prUrl": "https://github.com/traceroot-ai/traceroot/pull/3607",
+    "status": "open",
+    "createdAt": "2026-12-05",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-05",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 87,
+      "deletions": 19,
+      "filesChanged": 4
     }
   },
   {
@@ -415,25 +453,6 @@
       "additions": 85,
       "deletions": 12,
       "filesChanged": 4
-    }
-  },
-  {
-    "id": "mattermost-mattermost-39563",
-    "repo": "mattermost/mattermost",
-    "repoUrl": "https://github.com/mattermost/mattermost",
-    "prNumber": 39563,
-    "prTitle": "Fix translations showing the opposite action in several locales",
-    "prUrl": "https://github.com/mattermost/mattermost/pull/39563",
-    "status": "open",
-    "createdAt": "2026-10-29",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-11-09",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 13,
-      "deletions": 13,
-      "filesChanged": 11
     }
   },
   {
