@@ -1,5 +1,43 @@
 [
   {
+    "id": "elsa-workflows-elsa-core-9407",
+    "repo": "elsa-workflows/elsa-core",
+    "repoUrl": "https://github.com/elsa-workflows/elsa-core",
+    "prNumber": 9407,
+    "prTitle": "fix(modular-server): declare Identity dependency on ExternalAuthentication and scope external auth to Default shell",
+    "prUrl": "https://github.com/elsa-workflows/elsa-core/pull/9407",
+    "status": "open",
+    "createdAt": "2026-12-06",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-06",
+    "language": "C#",
+    "stats": {
+      "additions": 121,
+      "deletions": 12,
+      "filesChanged": 6
+    }
+  },
+  {
+    "id": "floating-ui-floating-ui-3573",
+    "repo": "floating-ui/floating-ui",
+    "repoUrl": "https://github.com/floating-ui/floating-ui",
+    "prNumber": 3573,
+    "prTitle": "fix(utils): detect size-container containing blocks in older browsers",
+    "prUrl": "https://github.com/floating-ui/floating-ui/pull/3573",
+    "status": "open",
+    "createdAt": "2026-12-06",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-06",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 243,
+      "deletions": 1,
+      "filesChanged": 3
+    }
+  },
+  {
     "id": "wolvenkit-wolvenkit-3335",
     "repo": "WolvenKit/WolvenKit",
     "repoUrl": "https://github.com/WolvenKit/WolvenKit",
