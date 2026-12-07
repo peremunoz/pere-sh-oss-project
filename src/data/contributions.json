@@ -1,5 +1,24 @@
 [
   {
+    "id": "adobe-react-spectrum-11067",
+    "repo": "adobe/react-spectrum",
+    "repoUrl": "https://github.com/adobe/react-spectrum",
+    "prNumber": 11067,
+    "prTitle": "fix(ToggleButtonGroup): focus selected item on keyboard entry in single-selection mode",
+    "prUrl": "https://github.com/adobe/react-spectrum/pull/11067",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-07",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 340,
+      "deletions": 2,
+      "filesChanged": 3
+    }
+  },
+  {
     "id": "elsa-workflows-elsa-core-9407",
     "repo": "elsa-workflows/elsa-core",
     "repoUrl": "https://github.com/elsa-workflows/elsa-core",
@@ -130,25 +149,6 @@
       "additions": 87,
       "deletions": 19,
       "filesChanged": 4
-    }
-  },
-  {
-    "id": "adobe-react-spectrum-11067",
-    "repo": "adobe/react-spectrum",
-    "repoUrl": "https://github.com/adobe/react-spectrum",
-    "prNumber": 11067,
-    "prTitle": "fix(ToggleButtonGroup): focus selected item on keyboard entry in single-selection mode",
-    "prUrl": "https://github.com/adobe/react-spectrum/pull/11067",
-    "status": "open",
-    "createdAt": "2026-12-01",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-04",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 340,
-      "deletions": 2,
-      "filesChanged": 3
     }
   },
   {
