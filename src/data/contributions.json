@@ -1,5 +1,43 @@
 [
   {
+    "id": "serilog-serilog-2270",
+    "repo": "serilog/serilog",
+    "repoUrl": "https://github.com/serilog/serilog",
+    "prNumber": 2270,
+    "prTitle": "Fix BatchingSink dropping an event when shutdown is signalled during DrainOnFailure (#2268)",
+    "prUrl": "https://github.com/serilog/serilog/pull/2270",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-08",
+    "language": "C#",
+    "stats": {
+      "additions": 128,
+      "deletions": 3,
+      "filesChanged": 2
+    }
+  },
+  {
+    "id": "h3js-h3-1690",
+    "repo": "h3js/h3",
+    "repoUrl": "https://github.com/h3js/h3",
+    "prNumber": 1690,
+    "prTitle": "fix(middleware): catch 404 and returned errors in onError middleware",
+    "prUrl": "https://github.com/h3js/h3/pull/1690",
+    "status": "open",
+    "createdAt": "2026-12-01",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-08",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 303,
+      "deletions": 8,
+      "filesChanged": 4
+    }
+  },
+  {
     "id": "adobe-react-spectrum-11067",
     "repo": "adobe/react-spectrum",
     "repoUrl": "https://github.com/adobe/react-spectrum",
@@ -167,44 +205,6 @@
     "stats": {
       "additions": 134,
       "deletions": 9,
-      "filesChanged": 2
-    }
-  },
-  {
-    "id": "serilog-serilog-2270",
-    "repo": "serilog/serilog",
-    "repoUrl": "https://github.com/serilog/serilog",
-    "prNumber": 2270,
-    "prTitle": "Fix BatchingSink dropping an event when shutdown is signalled during DrainOnFailure (#2268)",
-    "prUrl": "https://github.com/serilog/serilog/pull/2270",
-    "status": "open",
-    "createdAt": "2026-12-01",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-02",
-    "language": "C#",
-    "stats": {
-      "additions": 120,
-      "deletions": 3,
-      "filesChanged": 2
-    }
-  },
-  {
-    "id": "h3js-h3-1690",
-    "repo": "h3js/h3",
-    "repoUrl": "https://github.com/h3js/h3",
-    "prNumber": 1690,
-    "prTitle": "fix(middleware): catch 404 and returned errors in onError middleware",
-    "prUrl": "https://github.com/h3js/h3/pull/1690",
-    "status": "open",
-    "createdAt": "2026-12-01",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-01",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 156,
-      "deletions": 7,
       "filesChanged": 2
     }
   },
