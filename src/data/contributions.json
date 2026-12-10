@@ -1,5 +1,43 @@
 [
   {
+    "id": "mattermost-mattermost-39563",
+    "repo": "mattermost/mattermost",
+    "repoUrl": "https://github.com/mattermost/mattermost",
+    "prNumber": 39563,
+    "prTitle": "Fix translations showing the opposite action in several locales",
+    "prUrl": "https://github.com/mattermost/mattermost/pull/39563",
+    "status": "closed",
+    "createdAt": "2026-10-29",
+    "mergedAt": null,
+    "closedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 13,
+      "deletions": 13,
+      "filesChanged": 11
+    }
+  },
+  {
+    "id": "microsoft-kiota-8609",
+    "repo": "microsoft/kiota",
+    "repoUrl": "https://github.com/microsoft/kiota",
+    "prNumber": 8609,
+    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
+    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
+    "status": "open",
+    "createdAt": "2026-11-16",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-09",
+    "language": "C#",
+    "stats": {
+      "additions": 678,
+      "deletions": 26,
+      "filesChanged": 5
+    }
+  },
+  {
     "id": "serilog-serilog-2270",
     "repo": "serilog/serilog",
     "repoUrl": "https://github.com/serilog/serilog",
@@ -152,25 +190,6 @@
     }
   },
   {
-    "id": "mattermost-mattermost-39563",
-    "repo": "mattermost/mattermost",
-    "repoUrl": "https://github.com/mattermost/mattermost",
-    "prNumber": 39563,
-    "prTitle": "Fix translations showing the opposite action in several locales",
-    "prUrl": "https://github.com/mattermost/mattermost/pull/39563",
-    "status": "open",
-    "createdAt": "2026-10-29",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-05",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 13,
-      "deletions": 13,
-      "filesChanged": 11
-    }
-  },
-  {
     "id": "traceroot-ai-traceroot-3607",
     "repo": "traceroot-ai/traceroot",
     "repoUrl": "https://github.com/traceroot-ai/traceroot",
@@ -225,25 +244,6 @@
       "additions": 106,
       "deletions": 35,
       "filesChanged": 8
-    }
-  },
-  {
-    "id": "microsoft-kiota-8609",
-    "repo": "microsoft/kiota",
-    "repoUrl": "https://github.com/microsoft/kiota",
-    "prNumber": 8609,
-    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
-    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
-    "status": "open",
-    "createdAt": "2026-11-16",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-11-28",
-    "language": "C#",
-    "stats": {
-      "additions": 678,
-      "deletions": 26,
-      "filesChanged": 5
     }
   },
   {
