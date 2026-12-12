@@ -1,5 +1,24 @@
 [
   {
+    "id": "microsoft-kiota-8609",
+    "repo": "microsoft/kiota",
+    "repoUrl": "https://github.com/microsoft/kiota",
+    "prNumber": 8609,
+    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
+    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
+    "status": "open",
+    "createdAt": "2026-11-16",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-11",
+    "language": "C#",
+    "stats": {
+      "additions": 678,
+      "deletions": 26,
+      "filesChanged": 5
+    }
+  },
+  {
     "id": "serilog-serilog-2270",
     "repo": "serilog/serilog",
     "repoUrl": "https://github.com/serilog/serilog",
@@ -73,25 +92,6 @@
       "additions": 13,
       "deletions": 13,
       "filesChanged": 11
-    }
-  },
-  {
-    "id": "microsoft-kiota-8609",
-    "repo": "microsoft/kiota",
-    "repoUrl": "https://github.com/microsoft/kiota",
-    "prNumber": 8609,
-    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
-    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
-    "status": "open",
-    "createdAt": "2026-11-16",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-09",
-    "language": "C#",
-    "stats": {
-      "additions": 678,
-      "deletions": 26,
-      "filesChanged": 5
     }
   },
   {
