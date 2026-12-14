@@ -1,5 +1,24 @@
 [
   {
+    "id": "serilog-serilog-2270",
+    "repo": "serilog/serilog",
+    "repoUrl": "https://github.com/serilog/serilog",
+    "prNumber": 2270,
+    "prTitle": "Fix BatchingSink dropping an event when shutdown is signalled during DrainOnFailure (#2268)",
+    "prUrl": "https://github.com/serilog/serilog/pull/2270",
+    "status": "merged",
+    "createdAt": "2026-12-01",
+    "mergedAt": "2026-12-13",
+    "closedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "language": "C#",
+    "stats": {
+      "additions": 1,
+      "deletions": 1,
+      "filesChanged": 1
+    }
+  },
+  {
     "id": "microsoft-kiota-8609",
     "repo": "microsoft/kiota",
     "repoUrl": "https://github.com/microsoft/kiota",
@@ -16,25 +35,6 @@
       "additions": 761,
       "deletions": 26,
       "filesChanged": 5
-    }
-  },
-  {
-    "id": "serilog-serilog-2270",
-    "repo": "serilog/serilog",
-    "repoUrl": "https://github.com/serilog/serilog",
-    "prNumber": 2270,
-    "prTitle": "Fix BatchingSink dropping an event when shutdown is signalled during DrainOnFailure (#2268)",
-    "prUrl": "https://github.com/serilog/serilog/pull/2270",
-    "status": "open",
-    "createdAt": "2026-12-01",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-12",
-    "language": "C#",
-    "stats": {
-      "additions": 1,
-      "deletions": 1,
-      "filesChanged": 1
     }
   },
   {
