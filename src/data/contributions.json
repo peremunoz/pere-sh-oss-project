@@ -1,5 +1,24 @@
 [
   {
+    "id": "elsa-workflows-elsa-core-9407",
+    "repo": "elsa-workflows/elsa-core",
+    "repoUrl": "https://github.com/elsa-workflows/elsa-core",
+    "prNumber": 9407,
+    "prTitle": "fix(modular-server): declare Identity dependency on ExternalAuthentication and scope external auth to Default shell",
+    "prUrl": "https://github.com/elsa-workflows/elsa-core/pull/9407",
+    "status": "merged",
+    "createdAt": "2026-12-06",
+    "mergedAt": "2026-12-14",
+    "closedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "language": "C#",
+    "stats": {
+      "additions": 121,
+      "deletions": 12,
+      "filesChanged": 6
+    }
+  },
+  {
     "id": "serilog-serilog-2270",
     "repo": "serilog/serilog",
     "repoUrl": "https://github.com/serilog/serilog",
@@ -54,25 +73,6 @@
       "additions": 303,
       "deletions": 8,
       "filesChanged": 4
-    }
-  },
-  {
-    "id": "elsa-workflows-elsa-core-9407",
-    "repo": "elsa-workflows/elsa-core",
-    "repoUrl": "https://github.com/elsa-workflows/elsa-core",
-    "prNumber": 9407,
-    "prTitle": "fix(modular-server): declare Identity dependency on ExternalAuthentication and scope external auth to Default shell",
-    "prUrl": "https://github.com/elsa-workflows/elsa-core/pull/9407",
-    "status": "open",
-    "createdAt": "2026-12-06",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-10",
-    "language": "C#",
-    "stats": {
-      "additions": 121,
-      "deletions": 12,
-      "filesChanged": 6
     }
   },
   {
