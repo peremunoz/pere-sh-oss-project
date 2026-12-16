@@ -1,5 +1,43 @@
 [
   {
+    "id": "microsoft-kiota-8609",
+    "repo": "microsoft/kiota",
+    "repoUrl": "https://github.com/microsoft/kiota",
+    "prNumber": 8609,
+    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
+    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
+    "status": "open",
+    "createdAt": "2026-11-16",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-15",
+    "language": "C#",
+    "stats": {
+      "additions": 1079,
+      "deletions": 31,
+      "filesChanged": 5
+    }
+  },
+  {
+    "id": "wolvenkit-wolvenkit-3335",
+    "repo": "WolvenKit/WolvenKit",
+    "repoUrl": "https://github.com/WolvenKit/WolvenKit",
+    "prNumber": 3335,
+    "prTitle": "Fix empty CVariant crashing JSON export and CR2W serialization",
+    "prUrl": "https://github.com/WolvenKit/WolvenKit/pull/3335",
+    "status": "open",
+    "createdAt": "2026-12-05",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-15",
+    "language": "C#",
+    "stats": {
+      "additions": 298,
+      "deletions": 14,
+      "filesChanged": 8
+    }
+  },
+  {
     "id": "elsa-workflows-elsa-core-9407",
     "repo": "elsa-workflows/elsa-core",
     "repoUrl": "https://github.com/elsa-workflows/elsa-core",
@@ -35,25 +73,6 @@
       "additions": 1,
       "deletions": 1,
       "filesChanged": 1
-    }
-  },
-  {
-    "id": "microsoft-kiota-8609",
-    "repo": "microsoft/kiota",
-    "repoUrl": "https://github.com/microsoft/kiota",
-    "prNumber": 8609,
-    "prTitle": "fix: preserve nullable enum collections with null-only enum branches",
-    "prUrl": "https://github.com/microsoft/kiota/pull/8609",
-    "status": "open",
-    "createdAt": "2026-11-16",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-12",
-    "language": "C#",
-    "stats": {
-      "additions": 761,
-      "deletions": 26,
-      "filesChanged": 5
     }
   },
   {
@@ -130,25 +149,6 @@
       "additions": 260,
       "deletions": 1,
       "filesChanged": 3
-    }
-  },
-  {
-    "id": "wolvenkit-wolvenkit-3335",
-    "repo": "WolvenKit/WolvenKit",
-    "repoUrl": "https://github.com/WolvenKit/WolvenKit",
-    "prNumber": 3335,
-    "prTitle": "Fix empty CVariant crashing JSON export and CR2W serialization",
-    "prUrl": "https://github.com/WolvenKit/WolvenKit/pull/3335",
-    "status": "open",
-    "createdAt": "2026-12-05",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-05",
-    "language": "C#",
-    "stats": {
-      "additions": 298,
-      "deletions": 14,
-      "filesChanged": 8
     }
   },
   {
