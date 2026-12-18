@@ -19,6 +19,25 @@
     }
   },
   {
+    "id": "backstage-backstage-36911",
+    "repo": "backstage/backstage",
+    "repoUrl": "https://github.com/backstage/backstage",
+    "prNumber": 36911,
+    "prTitle": "fix(scaffolder): allow GitHub Apps with selected repositories to create repos",
+    "prUrl": "https://github.com/backstage/backstage/pull/36911",
+    "status": "open",
+    "createdAt": "2026-11-16",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-18",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 632,
+      "deletions": 59,
+      "filesChanged": 10
+    }
+  },
+  {
     "id": "microsoft-kiota-8609",
     "repo": "microsoft/kiota",
     "repoUrl": "https://github.com/microsoft/kiota",
@@ -396,25 +415,6 @@
       "additions": 60,
       "deletions": 2,
       "filesChanged": 4
-    }
-  },
-  {
-    "id": "backstage-backstage-36911",
-    "repo": "backstage/backstage",
-    "repoUrl": "https://github.com/backstage/backstage",
-    "prNumber": 36911,
-    "prTitle": "fix(scaffolder): allow GitHub Apps with selected repositories to create repos",
-    "prUrl": "https://github.com/backstage/backstage/pull/36911",
-    "status": "open",
-    "createdAt": "2026-11-16",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-11-18",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 632,
-      "deletions": 59,
-      "filesChanged": 10
     }
   },
   {
