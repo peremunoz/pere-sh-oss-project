@@ -1,24 +1,5 @@
 [
   {
-    "id": "floating-ui-floating-ui-3573",
-    "repo": "floating-ui/floating-ui",
-    "repoUrl": "https://github.com/floating-ui/floating-ui",
-    "prNumber": 3573,
-    "prTitle": "fix(utils): detect size-container containing blocks in older browsers",
-    "prUrl": "https://github.com/floating-ui/floating-ui/pull/3573",
-    "status": "closed",
-    "createdAt": "2026-12-06",
-    "mergedAt": null,
-    "closedAt": "2026-12-18",
-    "updatedAt": "2026-12-18",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 260,
-      "deletions": 1,
-      "filesChanged": 3
-    }
-  },
-  {
     "id": "backstage-backstage-36911",
     "repo": "backstage/backstage",
     "repoUrl": "https://github.com/backstage/backstage",
@@ -29,7 +10,7 @@
     "createdAt": "2026-11-16",
     "mergedAt": null,
     "closedAt": null,
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-20",
     "language": "TypeScript",
     "stats": {
       "additions": 632,
@@ -48,12 +29,50 @@
     "createdAt": "2026-11-16",
     "mergedAt": null,
     "closedAt": null,
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-20",
     "language": "C#",
     "stats": {
-      "additions": 1079,
-      "deletions": 31,
+      "additions": 1223,
+      "deletions": 36,
       "filesChanged": 5
+    }
+  },
+  {
+    "id": "akkadotnet-akka-net-9165",
+    "repo": "akkadotnet/akka.net",
+    "repoUrl": "https://github.com/akkadotnet/akka.net",
+    "prNumber": 9165,
+    "prTitle": "Inherit base-class message formatter defaults and match Option<T> field formatters",
+    "prUrl": "https://github.com/akkadotnet/akka.net/pull/9165",
+    "status": "open",
+    "createdAt": "2026-12-05",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-20",
+    "language": "C#",
+    "stats": {
+      "additions": 545,
+      "deletions": 31,
+      "filesChanged": 6
+    }
+  },
+  {
+    "id": "floating-ui-floating-ui-3573",
+    "repo": "floating-ui/floating-ui",
+    "repoUrl": "https://github.com/floating-ui/floating-ui",
+    "prNumber": 3573,
+    "prTitle": "fix(utils): detect size-container containing blocks in older browsers",
+    "prUrl": "https://github.com/floating-ui/floating-ui/pull/3573",
+    "status": "closed",
+    "createdAt": "2026-12-06",
+    "mergedAt": null,
+    "closedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 260,
+      "deletions": 1,
+      "filesChanged": 3
     }
   },
   {
@@ -187,25 +206,6 @@
       "additions": 73,
       "deletions": 14,
       "filesChanged": 3
-    }
-  },
-  {
-    "id": "akkadotnet-akka-net-9165",
-    "repo": "akkadotnet/akka.net",
-    "repoUrl": "https://github.com/akkadotnet/akka.net",
-    "prNumber": 9165,
-    "prTitle": "Inherit base-class message formatter defaults and match Option<T> field formatters",
-    "prUrl": "https://github.com/akkadotnet/akka.net/pull/9165",
-    "status": "open",
-    "createdAt": "2026-12-05",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-05",
-    "language": "C#",
-    "stats": {
-      "additions": 539,
-      "deletions": 29,
-      "filesChanged": 6
     }
   },
   {
