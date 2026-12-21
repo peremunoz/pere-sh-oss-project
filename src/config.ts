@@ -7,7 +7,7 @@ export const profileConfig: ProfileConfig = {
   avatarUrl: '/avatar.jpg',
   avatarFallbackInitials: 'PM',
   links: {
-    website: 'https://pere.sh',
+    website: 'https://www.pere.sh/',
     github: 'https://github.com/peremunoz',
     projectRepo: 'https://github.com/peremunoz/pere-sh-oss-project',
     linkedin: 'https://www.linkedin.com/in/peremunoz',

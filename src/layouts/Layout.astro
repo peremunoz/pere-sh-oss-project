@@ -19,8 +19,10 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Person',
-      '@id': 'https://pere.sh/#person',
+      '@id': 'https://www.pere.sh/#person',
       name: profileConfig.name,
+      alternateName: profileConfig.handle,
+      image: new URL(profileConfig.avatarUrl, Astro.site || 'https://oss.pere.sh').href,
       url: profileConfig.links.website,
       sameAs: [
         profileConfig.links.github,
@@ -35,7 +37,8 @@ const jsonLd = {
       url: 'https://oss.pere.sh/',
       name: title,
       description: description,
-      about: { '@id': 'https://pere.sh/#person' },
+      mainEntity: { '@id': 'https://www.pere.sh/#person' },
+      about: { '@id': 'https://www.pere.sh/#person' },
       isPartOf: {
         '@type': 'WebSite',
         '@id': 'https://oss.pere.sh/#website',
