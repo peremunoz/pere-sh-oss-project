@@ -1,5 +1,24 @@
 [
   {
+    "id": "copperheadhq-copperhead-570",
+    "repo": "copperheadhq/copperhead",
+    "repoUrl": "https://github.com/copperheadhq/copperhead",
+    "prNumber": 570,
+    "prTitle": "fix(draft): avoid infinite loop when a group overflows A0",
+    "prUrl": "https://github.com/copperheadhq/copperhead/pull/570",
+    "status": "open",
+    "createdAt": "2026-12-04",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-23",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 134,
+      "deletions": 9,
+      "filesChanged": 2
+    }
+  },
+  {
     "id": "backstage-backstage-36911",
     "repo": "backstage/backstage",
     "repoUrl": "https://github.com/backstage/backstage",
@@ -225,25 +244,6 @@
       "additions": 87,
       "deletions": 19,
       "filesChanged": 4
-    }
-  },
-  {
-    "id": "copperheadhq-copperhead-570",
-    "repo": "copperheadhq/copperhead",
-    "repoUrl": "https://github.com/copperheadhq/copperhead",
-    "prNumber": 570,
-    "prTitle": "fix(draft): avoid infinite loop when a group overflows A0",
-    "prUrl": "https://github.com/copperheadhq/copperhead/pull/570",
-    "status": "open",
-    "createdAt": "2026-12-04",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-04",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 134,
-      "deletions": 9,
-      "filesChanged": 2
     }
   },
   {
