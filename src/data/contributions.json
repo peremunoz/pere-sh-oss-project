@@ -1,5 +1,62 @@
 [
   {
+    "id": "akkadotnet-akka-net-9165",
+    "repo": "akkadotnet/akka.net",
+    "repoUrl": "https://github.com/akkadotnet/akka.net",
+    "prNumber": 9165,
+    "prTitle": "Inherit base-class message formatter defaults and match Option<T> field formatters",
+    "prUrl": "https://github.com/akkadotnet/akka.net/pull/9165",
+    "status": "merged",
+    "createdAt": "2026-12-05",
+    "mergedAt": "2026-12-25",
+    "closedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "language": "C#",
+    "stats": {
+      "additions": 470,
+      "deletions": 42,
+      "filesChanged": 8
+    }
+  },
+  {
+    "id": "jonathanpeppers-dotnes-713",
+    "repo": "jonathanpeppers/dotnes",
+    "repoUrl": "https://github.com/jonathanpeppers/dotnes",
+    "prNumber": 713,
+    "prTitle": "Reject unsupported ca65 directives in Ca65Assembler",
+    "prUrl": "https://github.com/jonathanpeppers/dotnes/pull/713",
+    "status": "open",
+    "createdAt": "2026-12-24",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-24",
+    "language": "C#",
+    "stats": {
+      "additions": 136,
+      "deletions": 26,
+      "filesChanged": 2
+    }
+  },
+  {
+    "id": "libp2p-js-libp2p-3808",
+    "repo": "libp2p/js-libp2p",
+    "repoUrl": "https://github.com/libp2p/js-libp2p",
+    "prNumber": 3808,
+    "prTitle": "fix(webtransport): defer session close on abort",
+    "prUrl": "https://github.com/libp2p/js-libp2p/pull/3808",
+    "status": "open",
+    "createdAt": "2026-12-24",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-24",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 156,
+      "deletions": 9,
+      "filesChanged": 4
+    }
+  },
+  {
     "id": "copperheadhq-copperhead-570",
     "repo": "copperheadhq/copperhead",
     "repoUrl": "https://github.com/copperheadhq/copperhead",
@@ -54,25 +111,6 @@
       "additions": 1376,
       "deletions": 36,
       "filesChanged": 5
-    }
-  },
-  {
-    "id": "akkadotnet-akka-net-9165",
-    "repo": "akkadotnet/akka.net",
-    "repoUrl": "https://github.com/akkadotnet/akka.net",
-    "prNumber": 9165,
-    "prTitle": "Inherit base-class message formatter defaults and match Option<T> field formatters",
-    "prUrl": "https://github.com/akkadotnet/akka.net/pull/9165",
-    "status": "open",
-    "createdAt": "2026-12-05",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-20",
-    "language": "C#",
-    "stats": {
-      "additions": 545,
-      "deletions": 31,
-      "filesChanged": 6
     }
   },
   {
