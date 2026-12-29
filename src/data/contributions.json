@@ -1,5 +1,24 @@
 [
   {
+    "id": "jonathanpeppers-dotnes-713",
+    "repo": "jonathanpeppers/dotnes",
+    "repoUrl": "https://github.com/jonathanpeppers/dotnes",
+    "prNumber": 713,
+    "prTitle": "Reject unsupported ca65 directives in Ca65Assembler",
+    "prUrl": "https://github.com/jonathanpeppers/dotnes/pull/713",
+    "status": "merged",
+    "createdAt": "2026-12-24",
+    "mergedAt": "2026-12-29",
+    "closedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "language": "C#",
+    "stats": {
+      "additions": 219,
+      "deletions": 30,
+      "filesChanged": 4
+    }
+  },
+  {
     "id": "akkadotnet-akka-net-9165",
     "repo": "akkadotnet/akka.net",
     "repoUrl": "https://github.com/akkadotnet/akka.net",
@@ -16,25 +35,6 @@
       "additions": 470,
       "deletions": 42,
       "filesChanged": 8
-    }
-  },
-  {
-    "id": "jonathanpeppers-dotnes-713",
-    "repo": "jonathanpeppers/dotnes",
-    "repoUrl": "https://github.com/jonathanpeppers/dotnes",
-    "prNumber": 713,
-    "prTitle": "Reject unsupported ca65 directives in Ca65Assembler",
-    "prUrl": "https://github.com/jonathanpeppers/dotnes/pull/713",
-    "status": "open",
-    "createdAt": "2026-12-24",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-24",
-    "language": "C#",
-    "stats": {
-      "additions": 136,
-      "deletions": 26,
-      "filesChanged": 2
     }
   },
   {
