@@ -1,5 +1,24 @@
 [
   {
+    "id": "backstage-backstage-36911",
+    "repo": "backstage/backstage",
+    "repoUrl": "https://github.com/backstage/backstage",
+    "prNumber": 36911,
+    "prTitle": "fix(scaffolder): allow GitHub Apps with selected repositories to create repos",
+    "prUrl": "https://github.com/backstage/backstage/pull/36911",
+    "status": "open",
+    "createdAt": "2026-11-16",
+    "mergedAt": null,
+    "closedAt": null,
+    "updatedAt": "2026-12-30",
+    "language": "TypeScript",
+    "stats": {
+      "additions": 612,
+      "deletions": 59,
+      "filesChanged": 10
+    }
+  },
+  {
     "id": "jonathanpeppers-dotnes-713",
     "repo": "jonathanpeppers/dotnes",
     "repoUrl": "https://github.com/jonathanpeppers/dotnes",
@@ -73,25 +92,6 @@
       "additions": 134,
       "deletions": 9,
       "filesChanged": 2
-    }
-  },
-  {
-    "id": "backstage-backstage-36911",
-    "repo": "backstage/backstage",
-    "repoUrl": "https://github.com/backstage/backstage",
-    "prNumber": 36911,
-    "prTitle": "fix(scaffolder): allow GitHub Apps with selected repositories to create repos",
-    "prUrl": "https://github.com/backstage/backstage/pull/36911",
-    "status": "open",
-    "createdAt": "2026-11-16",
-    "mergedAt": null,
-    "closedAt": null,
-    "updatedAt": "2026-12-22",
-    "language": "TypeScript",
-    "stats": {
-      "additions": 612,
-      "deletions": 59,
-      "filesChanged": 10
     }
   },
   {
